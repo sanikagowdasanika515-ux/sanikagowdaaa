@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajeev Institute of Technology | Admissions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">RIT<span>.</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#admission">Admissions</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <a href="#admission" class="nav-btn">Apply Now</a>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">WELCOME TO RAJEEV INSTITUTE OF TECHNOLOGY</p>
+        <h1>Build Your Future<br>With <span>Quality Education</span></h1>
+        <p>Learn, Innovate, Lead and achieve your dreams.
+        Join us to explore knowledge, technology and endless opportunities.</p>
+        <a href="#courses" class="btn">Explore Courses</a>
+        <a href="#admission" class="btn btn-light">Apply for Admission</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <p class="small-title">WHO WE ARE</p>
+    <h2>About Our College</h2>
+    <p class="intro">
+        Rajeev Institute of Technology is dedicated to providing
+        quality education and developing skilled, responsible
+        and innovative graduates. Our institution encourages
+        academic excellence, creativity, leadership and practical learning.
+    </p>
+
+    <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900"
+             alt="College building">
+        <div>
+            <h3>Education for a Better Tomorrow</h3>
+            <p>We focus on theoretical knowledge, practical experience,
+            technical skills and personality development.</p>
+            <p>Our students are encouraged to participate in workshops,
+            technical events, seminars, projects and extracurricular activities.</p>
+            <ul>
+                <li>Experienced faculty members</li>
+                <li>Modern learning environment</li>
+                <li>Technical and cultural activities</li>
+                <li>Career guidance and placement training</li>
+            </ul>
+            <a href="#facilities" class="btn">Discover More</a>
+        </div>
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<section class="stats">
+    <div><h2>20+</h2><p>Expert Faculty (Sample)</p></div>
+    <div><h2>10+</h2><p>Modern Labs (Sample)</p></div>
+    <div><h2>5+</h2><p>Departments (Sample)</p></div>
+    <div><h2>100%</h2><p>Learning Commitment</p></div>
+</section>
+
+<!-- COURSES -->
+<section class="section light" id="courses">
+    <p class="small-title">WHAT WE OFFER</p>
+    <h2>Our Academic Programs</h2>
+    <p class="intro">Choose a course that matches your interests and career goals.</p>
+
+    <div class="cards">
+        <div class="course-card">
+            <div class="course-icon">💻</div>
+            <h3>Computer Science Engineering</h3>
+            <p>Learn programming, software development, AI,
+            databases and modern computing technologies.</p>
+            <a href="#admission">Apply Now →</a>
+        </div>
+        <div class="course-card">
+            <div class="course-icon"></div>
+            <h3>Mechanical Engineering</h3>
+            <p>Explore machines, manufacturing, design,
+            mechanics and industrial technologies.</p>
+            <a href="#admission">Apply Now →</a>
+        </div>
+        <div class="course-card">
+            <div class="course-icon">🏗️</div>
+            <h3>Civil Engineering</h3>
+            <p>Study construction, structural design,
+            infrastructure and sustainable development.</p>
+            <a href="#admission">Apply Now →</a>
+        </div>
+        <div class="course-card">
+            <div class="course-icon">🔌</div>
+            <h3>Electrical Engineering</h3>
+            <p>Understand electrical systems, circuits,
+            power generation and automation.</p>
+            <a href="#admission">Apply Now →</a>
+        </div>
+    </div>
+    <p class="note">Note: These are sample programs for this website project. Replace them with the college's officially offered courses.</p>
+</section>
+
+<!-- ADMISSION -->
+<section class="section admission" id="admission">
+    <p class="small-title">JOIN OUR COLLEGE</p>
+    <h2>Online Admission Form</h2>
+    <p class="intro">Fill in your details to submit your admission enquiry.</p>
+
+    <form id="admissionForm">
+        <div class="form-grid">
+            <div>
+                <label>sanika</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+            <div>
+                <label>sanikagowdasanika515@gmail.com</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div>
+                <label>8310845070</label>
+                <input type="tel" id="phone" placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" required>
+            </div>
+            <div>
+                <label>Choose Course</label>
+                <select id="course" required>
+                    <option value="">Select a course</option>
+                    <option>Computer Science Engineering</option>
+                    <option>Mechanical Engineering</option>
+                    <option>Civil Engineering</option>
+                    <option>Electrical Engineering</option>
+                </select>
+            </div>
+            <div>
+                <label>Qualification</label>
+                <select id="qualification" required>
+                    <option value="">Select qualification</option>
+                    <option>PUC / 12th</option>
+                    <option>Diploma</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div>
+                <label>Preferred Admission Year</label>
+                <select id="year" required>
+                    <option value="">Select year</option>
+                    <option>2027-28</option>
+                    <option>2028-29</option>
+                </select>
+            </div>
+        </div>
+
+        <label>hassan</label>
+        <textarea id="address" placeholder="Enter your address" required></textarea>
+
+        <button type="submit" class="btn">Submit Application</button>
+        <p id="message"></p>
+    </form>
+</section>
+
+<!-- FACILITIES -->
+<section class="section light" id="facilities">
+    <p class="small-title">CAMPUS LIFE</p>
+    <h2>Our Facilities</h2>
+    <div class="cards">
+        <div class="facility-card">
+            <h3>📚 Library</h3>
+            <p>A learning space with books, journals and study resources.</p>
+        </div>
+        <div class="facility-card">
+            <h3>🖥️ Computer Labs</h3>
+            <p>Practical computer learning and programming facilities.</p>
+        </div>
+        <div class="facility-card">
+            <h3>🏏 Sports</h3>
+            <p>Sports and fitness activities for overall development.</p>
+        </div>
+        <div class="facility-card">
+            <h3>🚌 Transport</h3>
+            <p>Transport facilities for convenient student travel.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+    <p class="small-title">EXPLORE OUR CAMPUS</p>
+    <h2>College Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=700" alt="College campus">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700" alt="Classroom">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700" alt="Learning space">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700" alt="Students">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+    <p class="small-title">GET IN TOUCH</p>
+    <h2>Contact Us</h2>
+    <p>Rajeev Institute of Technology</p>
+    <p>Address: Hassan, Karnataka, India</p>
+    <p>Email: admissions@example.com</p>
+    <p>Phone: +91 9876543210</p>
+    <a href="mailto:admissions@example.com" class="btn">Email Us</a>
+</section>
+
+<footer>
+    <h3>RAJEEV INSTITUTE OF TECHNOLOGY</h3>
+    <p>Empowering Students Through Education and Innovation</p>
+    <p>© 2027 Rajeev Institute of Technology. Student Website Project.</p>
+    <a href="#home">Back to Top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
